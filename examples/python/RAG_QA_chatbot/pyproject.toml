@@ -6,9 +6,9 @@ requires-python = ">=3.11"
 dependencies = [
     # Ingestion
     "qdrant-client>=1.7.0",
-    "litellm>=1.0.0",
+    "litellm>=1.83.0",
     "python-frontmatter>=1.0.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "tqdm>=4.66.0",
     # Backend
     "fastapi>=0.109.0",
