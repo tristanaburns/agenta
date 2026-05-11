@@ -35,5 +35,5 @@ orjson = "^3"
 
 [tool.poetry.group.dev.dependencies]
 watchdog = { extras = ["watchmedo"], version = "^3" }
-pytest = "^8"
+pytest = "^9"
 pytest-asyncio = "^0.21"
